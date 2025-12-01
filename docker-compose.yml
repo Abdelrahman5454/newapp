@@ -1,0 +1,11 @@
+version: "3.8"
+
+services:
+  webapp:
+    image: node:14-alpine
+    container_name: simple-webapp
+    ports:
+      - "3000:3000"
+    command: sh -c "echo 'Hello from Docker Hub image!' && sleep infinity"
+    restart: unless-stopped
+
